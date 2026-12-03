@@ -1,0 +1,25 @@
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# secrets and logs
+.env
+.env.*
+*.log
+
+# Round 1 guard: nothing below may be committed before 11 Dec 2026, 12:00 PM
+/backend/
+/ml/
+/data/
+/tests/
+/scripts/
+*.joblib
+*.pkl
+*.pt
+*.onnx
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/

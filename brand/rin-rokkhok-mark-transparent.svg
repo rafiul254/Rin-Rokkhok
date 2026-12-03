@@ -1,0 +1,12 @@
+<svg width="96" height="96" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rin-Rokkhok">
+  
+  <path d="M50 15 L78 24 V49 C78 65 66 77 50 84 C34 77 22 65 22 49 V24 Z" fill="#2DD4BF" fill-opacity="0.09" stroke="#2DD4BF" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- rail in -->
+  <path d="M12 49 H22" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- rail out, interrupted: the detection event -->
+  <path d="M78 49 H84" stroke="#F87171" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="89" cy="49" r="3.6" fill="#F87171"/>
+  <circle cx="89" cy="49" r="7.4" stroke="#F87171" stroke-width="1.2" stroke-opacity="0.35"/>
+  <!-- inner rail marks: three stepped transactions -->
+  <path d="M36 62 V54 M46 68 V46 M56 60 V50" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.55"/>
+</svg>
