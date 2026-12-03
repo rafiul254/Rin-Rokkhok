@@ -1,28 +1,35 @@
 <div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="brand/rin-rokkhok-mark-light.svg">
   <img src="brand/rin-rokkhok-mark.svg" alt="Rin-Rokkhok shield logo" width="150">
 </picture>
+
 <h1>Rin-Rokkhok</h1>
- 
+
 <h3>ঋণ-রক্ষক · Debt Protector</h3>
- 
+
 <p><b>Predatory-lending detection for banks, MFS providers and payment service providers.</b></p>
-[![Category](https://img.shields.io/badge/Aethermind_2026-2.4_Fintech_%26_Financial_Inclusion-0F766E?style=for-the-badge)](#competition-context)
-[![Round](https://img.shields.io/badge/Round-1_·_static_prototype-1E293B?style=for-the-badge)](#round-1-scope)
-[![License](https://img.shields.io/badge/License-MIT-0F766E?style=for-the-badge)](LICENSE)
-[![Data](https://img.shields.io/badge/data-100%25_synthetic-64748B?style=for-the-badge)](#data-and-disclosure)
- 
-<h3>
-<a href="#live-prototype">Live prototype</a> ·
-<a href="#the-problem">Problem</a> ·
-<a href="#how-it-works">How it works</a> ·
-<a href="#planned-method">Method</a> ·
-<a href="#ai-tool-disclosure">Disclosure</a>
-</h3>
+
+<p>
+  <a href="#competition-context"><img src="https://img.shields.io/badge/Aethermind_2026-2.4_Fintech_%26_Financial_Inclusion-0F766E?style=for-the-badge" alt="Aethermind 2026 · 2.4 Fintech and Financial Inclusion"></a>
+  <a href="#round-1-scope"><img src="https://img.shields.io/badge/Round-1_·_static_prototype-1E293B?style=for-the-badge" alt="Round 1 · static prototype"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F766E?style=for-the-badge" alt="License MIT"></a>
+  <a href="#data-and-disclosure"><img src="https://img.shields.io/badge/data-100%25_synthetic-64748B?style=for-the-badge" alt="Data 100% synthetic"></a>
+</p>
+
+<p>
+  <a href="#live-prototype">Live prototype</a> ·
+  <a href="#the-problem">Problem</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#planned-method">Method</a> ·
+  <a href="#ai-tool-disclosure">Disclosure</a>
+</p>
+
 </div>
+
 ## At a glance
- 
+
 | | |
 |---|---|
 | **Problem** | Unlicensed lending apps run on bank, MFS and PSP payment rails, and providers have no automated way to see them. |
@@ -30,7 +37,7 @@
 | **Users** | Fraud and compliance teams at banks, MFS providers and payment service providers. |
 | **Status** | Round 1 static prototype with synthetic data. No backend or model in this repository. |
 | **Track and SDG** | 2.4 Fintech and Financial Inclusion · SDG 8.10 (supporting 16.4) |
- 
+
 ---
 
 ## Live prototype
@@ -198,10 +205,10 @@ All AI-generated code and text was reviewed by team members. The logo SVGs were 
 
 ## Team
 
-| Name                  | Role          | Institution                          |
-|-----------------------|---------------|--------------------------------------|
-| [Rafiul Islam]        | [Team Leader] | [University OF Frontier Technology, Bangladesh] |
-| [Syed Mashiur Rahman] | [Team member] | [University OF Frontier Technology, Bangladesh] |                                   |
+| Name | Role | Institution |
+|---|---|---|
+| Rafiul Islam | Team leader | University of Frontier Technology, Bangladesh |
+| Syed Mashiur Rahman | Team member | University of Frontier Technology, Bangladesh |
 
 ## License
 
