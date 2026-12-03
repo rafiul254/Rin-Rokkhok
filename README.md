@@ -1,18 +1,36 @@
 <div align="center">
-
-<img src="brand/rin-rokkhok-lockup-light.svg" alt="Rin-Rokkhok — ঋণ-রক্ষক" width="440">
-
-**Predatory-lending detection for banks, MFS providers and payment service providers.**
-
-[![Category](https://img.shields.io/badge/Aethermind_2026-2.4_Fintech_%26_Financial_Inclusion-0F766E?style=flat-square)](#competition-context)
-[![Round](https://img.shields.io/badge/Round-1_·_static_prototype-1E293B?style=flat-square)](#round-1-scope)
-[![License](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE)
-[![Data](https://img.shields.io/badge/data-100%25_synthetic-64748B?style=flat-square)](#data-and-disclosure)
-
-[Live prototype](#live-prototype) · [The problem](#the-problem) · [How it works](#how-it-works) · [Method](#planned-method) · [Disclosure](#ai-tool-disclosure)
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/rin-rokkhok-mark-light.svg">
+  <img src="brand/rin-rokkhok-mark.svg" alt="Rin-Rokkhok shield logo" width="150">
+</picture>
+<h1>Rin-Rokkhok</h1>
+ 
+<h3>ঋণ-রক্ষক · Debt Protector</h3>
+ 
+<p><b>Predatory-lending detection for banks, MFS providers and payment service providers.</b></p>
+[![Category](https://img.shields.io/badge/Aethermind_2026-2.4_Fintech_%26_Financial_Inclusion-0F766E?style=for-the-badge)](#competition-context)
+[![Round](https://img.shields.io/badge/Round-1_·_static_prototype-1E293B?style=for-the-badge)](#round-1-scope)
+[![License](https://img.shields.io/badge/License-MIT-0F766E?style=for-the-badge)](LICENSE)
+[![Data](https://img.shields.io/badge/data-100%25_synthetic-64748B?style=for-the-badge)](#data-and-disclosure)
+ 
+<h3>
+<a href="#live-prototype">Live prototype</a> ·
+<a href="#the-problem">Problem</a> ·
+<a href="#how-it-works">How it works</a> ·
+<a href="#planned-method">Method</a> ·
+<a href="#ai-tool-disclosure">Disclosure</a>
+</h3>
 </div>
-
+## At a glance
+ 
+| | |
+|---|---|
+| **Problem** | Unlicensed lending apps run on bank, MFS and PSP payment rails, and providers have no automated way to see them. |
+| **Solution** | A screening console that groups transactions into one actor, scores lending-like behaviour, and gives analysts an explainable queue and evidence bundle. |
+| **Users** | Fraud and compliance teams at banks, MFS providers and payment service providers. |
+| **Status** | Round 1 static prototype with synthetic data. No backend or model in this repository. |
+| **Track and SDG** | 2.4 Fintech and Financial Inclusion · SDG 8.10 (supporting 16.4) |
+ 
 ---
 
 ## Live prototype
